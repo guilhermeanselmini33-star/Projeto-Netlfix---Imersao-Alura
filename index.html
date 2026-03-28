@@ -8,24 +8,40 @@
 </head>
 <body>
     <main>
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo escuro/claro">
+            <span class="theme-icon">🌙</span>
+        </button>
         <header>
             <h1>Quem está assistindo?</h1>
         </header>
-        <section class="profiles" aria-label="Seleção de perfis">
-            <article class="profile">
+        <ul class="profiles" aria-label="Seleção de perfis">
+            <li class="profile">
                 <figure>
-                    <img src="./assets/profile1.png" alt="Homem Lindo">
+                    <img src="./assets/profile1.webp" alt="Heisenberg">
                 </figure>
-                <h2>Guilherme</h2>
-            </article>
-            <article class="profile">   
+                <h2>Heisenberg</h2>
+            </li>
+            <li class="profile">   
                 <figure>
-                    <img src="./assets/profile2.jpg" alt="Gremio imortal tricolor">
+                    <img src="./assets/profile2.webp" alt="Jesse">
                 </figure>
-                <h2>Gabriel</h2>
-            </article>
-        </section>
+                <h2>Jesse</h2>
+            </li>
+            <li class="profile">   
+                <figure>
+                    <img src="./assets/profile3.webp" alt="Gus">
+                </figure>
+                <h2>Gus</h2>
+            </li>
+            <li class="profile">   
+                <figure>
+                    <img src="./assets/profile4.png" alt="Mike">
+                </figure>
+                <h2>Mike</h2>
+            </li>
+        </ul>
         <button class="manage-profiles">Gerenciar perfis</button>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
